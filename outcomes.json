@@ -4377,5 +4377,22 @@
     "rank_elo_conflict": false,
     "conflict_sided_with": null,
     "result": null
+  },
+  {
+    "key": "Pigossi L.|Oz I.|2026-12-05",
+    "pair": "oz i.|pigossi l.",
+    "date": "2026-12-05",
+    "p1": "Pigossi L.",
+    "p2": "Oz I.",
+    "winner_pred": "Oz I.",
+    "prob": 0.633,
+    "conf": 65,
+    "grade": "MEDIUM",
+    "surface": "hard",
+    "tournament": "Quito WTA",
+    "tier": "wta_tour",
+    "rank_elo_conflict": false,
+    "conflict_sided_with": null,
+    "result": null
   }
 ]
